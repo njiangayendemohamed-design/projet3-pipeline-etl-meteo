@@ -1,0 +1,27 @@
+# Fichiers secrets et variables d'environnement
+.env
+
+# Base de données locale SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers compilés et cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Configuration locale de l'éditeur (VS Code)
+.vscode/
+
+# Fichiers temporaires du système
+.DS_Store
+Thumbs.db
+
+# Données générées
+EXAMPLE.json
